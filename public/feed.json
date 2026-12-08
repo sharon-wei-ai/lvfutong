@@ -1,21 +1,22 @@
 {
-  "fetchedAt": "2026-12-07T06:16:25.632Z",
-  "itemCount": 7,
+  "fetchedAt": "2026-12-08T09:51:37.081Z",
+  "itemCount": 6,
   "sources": [
     {
       "sourceId": "mof-repair-fund",
       "status": "ok",
-      "ms": 4723
+      "ms": 2218
     },
     {
       "sourceId": "mof-notice",
       "status": "empty",
-      "ms": 2121
+      "ms": 2212
     },
     {
       "sourceId": "fj-lyj",
-      "status": "ok",
-      "ms": 4622
+      "status": "fail",
+      "error": "fetch failed",
+      "ms": 1887
     },
     {
       "sourceId": "gx-dnr",
@@ -27,29 +28,28 @@
       "sourceId": "nx-jy",
       "status": "fail",
       "error": "fetch failed",
-      "ms": 3739
+      "ms": 1624
     },
     {
       "sourceId": "mee-tzgg",
       "status": "empty",
-      "ms": 6450
+      "ms": 3418
     },
     {
       "sourceId": "forestry-gsgg",
-      "status": "fail",
-      "error": "The operation was aborted due to timeout",
-      "ms": 10001
+      "status": "empty",
+      "ms": 8636
     },
     {
       "sourceId": "yn-lcj-gsgg",
       "status": "fail",
       "error": "HTTP 404",
-      "ms": 4692
+      "ms": 4536
     },
     {
       "sourceId": "yn-dnr",
       "status": "ok",
-      "ms": 7100
+      "ms": 4170
     }
   ],
   "items": [
@@ -129,22 +129,9 @@
       "kind": "新发"
     },
     {
-      "id": "live-ea7e32f6",
-      "title": "福建省林业局等12单位印发关于加快林下经济高质量发展若干措施的通知 2026-02-11",
-      "url": "https://lyj.fujian.gov.cn/zwgk/zcfg/gfxwjnew/202602/t20260224_7099933.htm",
-      "source": "福建省林业局 · 部门文件",
-      "sourceId": "fj-lyj",
-      "region": "福建",
-      "topics": [
-        "understory"
-      ],
-      "date": "2026-02-24",
-      "kind": "新发"
-    },
-    {
-      "id": "live-b626591d",
-      "title": "云南省自然资源厅关于《广南堂上金业有限公司别力金矿东矿段矿区生态修复方案》通过审查的公告",
-      "url": "https://dnr.yn.gov.cn/scxx/kysc/jggs/202612/t20261201_4395699.html",
+      "id": "live-22e3b71d",
+      "title": "矿区生态修复方案审查结果公示",
+      "url": "https://dnr.yn.gov.cn/scxx/kysc/jggs/202612/t20261208_4397232.html",
       "source": "云南省自然资源厅 · 门户",
       "sourceId": "yn-dnr",
       "region": "云南",
@@ -152,7 +139,7 @@
         "mine",
         "landscape"
       ],
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "kind": "新发"
     }
   ]
