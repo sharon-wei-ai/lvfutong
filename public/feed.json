@@ -1,21 +1,21 @@
 {
-  "fetchedAt": "2026-12-10T13:01:39.038Z",
+  "fetchedAt": "2026-12-11T13:43:04.382Z",
   "itemCount": 9,
   "sources": [
     {
       "sourceId": "mof-repair-fund",
       "status": "ok",
-      "ms": 3004
+      "ms": 3698
     },
     {
       "sourceId": "mof-notice",
       "status": "empty",
-      "ms": 5098
+      "ms": 2065
     },
     {
       "sourceId": "fj-lyj",
       "status": "ok",
-      "ms": 4309
+      "ms": 5756
     },
     {
       "sourceId": "gx-dnr",
@@ -25,30 +25,29 @@
     },
     {
       "sourceId": "nx-jy",
-      "status": "fail",
-      "error": "fetch failed",
-      "ms": 5014
+      "status": "empty",
+      "ms": 3799
     },
     {
       "sourceId": "mee-tzgg",
       "status": "empty",
-      "ms": 6511
+      "ms": 4979
     },
     {
       "sourceId": "forestry-gsgg",
       "status": "empty",
-      "ms": 7669
+      "ms": 5684
     },
     {
       "sourceId": "yn-lcj-gsgg",
       "status": "fail",
       "error": "HTTP 404",
-      "ms": 7813
+      "ms": 5669
     },
     {
       "sourceId": "yn-dnr",
       "status": "ok",
-      "ms": 7227
+      "ms": 5232
     }
   ],
   "items": [
@@ -141,6 +140,20 @@
       "kind": "新发"
     },
     {
+      "id": "live-cccf1061",
+      "title": "矿区生态修复方案审查结果公示",
+      "url": "https://dnr.yn.gov.cn/scxx/kysc/jggs/202612/t20261211_4398699.html",
+      "source": "云南省自然资源厅 · 门户",
+      "sourceId": "yn-dnr",
+      "region": "云南",
+      "topics": [
+        "mine",
+        "landscape"
+      ],
+      "date": "2026-12-11",
+      "kind": "新发"
+    },
+    {
       "id": "live-b42392b8",
       "title": "云南省自然资源厅关于《富源县中劲鸿泰贸易有限公司墨红镇东兴煤矿矿区生态修复方案》通过审查的公告",
       "url": "https://dnr.yn.gov.cn/scxx/kysc/jggs/202612/t20261210_4397829.html",
@@ -166,20 +179,6 @@
         "landscape"
       ],
       "date": "2026-12-10",
-      "kind": "新发"
-    },
-    {
-      "id": "live-22e3b71d",
-      "title": "矿区生态修复方案审查结果公示",
-      "url": "https://dnr.yn.gov.cn/scxx/kysc/jggs/202612/t20261208_4397232.html",
-      "source": "云南省自然资源厅 · 门户",
-      "sourceId": "yn-dnr",
-      "region": "云南",
-      "topics": [
-        "mine",
-        "landscape"
-      ],
-      "date": "2026-12-08",
       "kind": "新发"
     }
   ]
