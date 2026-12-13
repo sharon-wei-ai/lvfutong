@@ -1,57 +1,56 @@
 {
-  "fetchedAt": "2026-12-12T13:42:12.176Z",
+  "fetchedAt": "2026-12-13T11:43:37.147Z",
   "itemCount": 3,
   "sources": [
     {
       "sourceId": "mof-repair-fund",
       "status": "fail",
       "error": "HTTP 502",
-      "ms": 4967
+      "ms": 2288
     },
     {
       "sourceId": "mof-notice",
-      "status": "empty",
-      "ms": 3021
+      "status": "fail",
+      "error": "HTTP 502",
+      "ms": 1829
     },
     {
       "sourceId": "fj-lyj",
       "status": "fail",
       "error": "fetch failed",
-      "ms": 3188
+      "ms": 1501
     },
     {
       "sourceId": "gx-dnr",
       "status": "fail",
       "error": "The operation was aborted due to timeout",
-      "ms": 10001
+      "ms": 10000
     },
     {
       "sourceId": "nx-jy",
-      "status": "fail",
-      "error": "fetch failed",
-      "ms": 3887
+      "status": "empty",
+      "ms": 2537
     },
     {
       "sourceId": "mee-tzgg",
       "status": "empty",
-      "ms": 6327
+      "ms": 4624
     },
     {
       "sourceId": "forestry-gsgg",
-      "status": "fail",
-      "error": "fetch failed",
-      "ms": 5336
+      "status": "empty",
+      "ms": 9835
     },
     {
       "sourceId": "yn-lcj-gsgg",
       "status": "fail",
       "error": "HTTP 404",
-      "ms": 6577
+      "ms": 5068
     },
     {
       "sourceId": "yn-dnr",
       "status": "ok",
-      "ms": 9714
+      "ms": 5235
     }
   ],
   "items": [
