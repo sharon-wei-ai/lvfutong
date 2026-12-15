@@ -1,22 +1,21 @@
 {
-  "fetchedAt": "2026-12-14T12:29:27.295Z",
-  "itemCount": 8,
+  "fetchedAt": "2026-12-15T18:20:58.522Z",
+  "itemCount": 9,
   "sources": [
     {
       "sourceId": "mof-repair-fund",
       "status": "ok",
-      "ms": 2641
+      "ms": 2658
     },
     {
       "sourceId": "mof-notice",
       "status": "empty",
-      "ms": 2866
+      "ms": 3092
     },
     {
       "sourceId": "fj-lyj",
-      "status": "fail",
-      "error": "fetch failed",
-      "ms": 2050
+      "status": "ok",
+      "ms": 4160
     },
     {
       "sourceId": "gx-dnr",
@@ -28,29 +27,29 @@
       "sourceId": "nx-jy",
       "status": "fail",
       "error": "fetch failed",
-      "ms": 2445
+      "ms": 3256
     },
     {
       "sourceId": "mee-tzgg",
       "status": "empty",
-      "ms": 3474
+      "ms": 4428
     },
     {
       "sourceId": "forestry-gsgg",
       "status": "fail",
       "error": "fetch failed",
-      "ms": 3706
+      "ms": 4310
     },
     {
       "sourceId": "yn-lcj-gsgg",
       "status": "fail",
       "error": "HTTP 404",
-      "ms": 3566
+      "ms": 5009
     },
     {
       "sourceId": "yn-dnr",
       "status": "ok",
-      "ms": 4223
+      "ms": 7160
     }
   ],
   "items": [
@@ -127,6 +126,19 @@
         "landscape"
       ],
       "date": "2024-11-22",
+      "kind": "新发"
+    },
+    {
+      "id": "live-ea7e32f6",
+      "title": "福建省林业局等12单位印发关于加快林下经济高质量发展若干措施的通知 2026-02-11",
+      "url": "https://lyj.fujian.gov.cn/zwgk/zcfg/gfxwjnew/202602/t20260224_7099933.htm",
+      "source": "福建省林业局 · 部门文件",
+      "sourceId": "fj-lyj",
+      "region": "福建",
+      "topics": [
+        "understory"
+      ],
+      "date": "2026-02-24",
       "kind": "新发"
     },
     {
