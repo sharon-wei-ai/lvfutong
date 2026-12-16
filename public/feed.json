@@ -1,21 +1,21 @@
 {
-  "fetchedAt": "2026-12-15T18:20:58.522Z",
-  "itemCount": 9,
+  "fetchedAt": "2026-12-16T11:00:09.019Z",
+  "itemCount": 7,
   "sources": [
     {
       "sourceId": "mof-repair-fund",
       "status": "ok",
-      "ms": 2658
+      "ms": 1471
     },
     {
       "sourceId": "mof-notice",
       "status": "empty",
-      "ms": 3092
+      "ms": 2838
     },
     {
       "sourceId": "fj-lyj",
       "status": "ok",
-      "ms": 4160
+      "ms": 2846
     },
     {
       "sourceId": "gx-dnr",
@@ -27,29 +27,29 @@
       "sourceId": "nx-jy",
       "status": "fail",
       "error": "fetch failed",
-      "ms": 3256
+      "ms": 3419
     },
     {
       "sourceId": "mee-tzgg",
       "status": "empty",
-      "ms": 4428
+      "ms": 1917
     },
     {
       "sourceId": "forestry-gsgg",
       "status": "fail",
       "error": "fetch failed",
-      "ms": 4310
+      "ms": 1584
     },
     {
       "sourceId": "yn-lcj-gsgg",
       "status": "fail",
       "error": "HTTP 404",
-      "ms": 5009
+      "ms": 2358
     },
     {
       "sourceId": "yn-dnr",
       "status": "ok",
-      "ms": 7160
+      "ms": 2599
     }
   ],
   "items": [
@@ -153,34 +153,6 @@
         "landscape"
       ],
       "date": "2026-12-11",
-      "kind": "新发"
-    },
-    {
-      "id": "live-b42392b8",
-      "title": "云南省自然资源厅关于《富源县中劲鸿泰贸易有限公司墨红镇东兴煤矿矿区生态修复方案》通过审查的公告",
-      "url": "https://dnr.yn.gov.cn/scxx/kysc/jggs/202612/t20261210_4397829.html",
-      "source": "云南省自然资源厅 · 门户",
-      "sourceId": "yn-dnr",
-      "region": "云南",
-      "topics": [
-        "mine",
-        "landscape"
-      ],
-      "date": "2026-12-10",
-      "kind": "新发"
-    },
-    {
-      "id": "live-b0b9e17a",
-      "title": "矿区生态修复方案审查结果公示",
-      "url": "https://dnr.yn.gov.cn/scxx/kysc/jggs/202612/t20261210_4397827.html",
-      "source": "云南省自然资源厅 · 门户",
-      "sourceId": "yn-dnr",
-      "region": "云南",
-      "topics": [
-        "mine",
-        "landscape"
-      ],
-      "date": "2026-12-10",
       "kind": "新发"
     }
   ]
