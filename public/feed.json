@@ -1,55 +1,54 @@
 {
-  "fetchedAt": "2026-12-16T11:00:09.019Z",
-  "itemCount": 7,
+  "fetchedAt": "2026-12-17T04:41:16.420Z",
+  "itemCount": 9,
   "sources": [
     {
       "sourceId": "mof-repair-fund",
       "status": "ok",
-      "ms": 1471
+      "ms": 2327
     },
     {
       "sourceId": "mof-notice",
       "status": "empty",
-      "ms": 2838
+      "ms": 2811
     },
     {
       "sourceId": "fj-lyj",
       "status": "ok",
-      "ms": 2846
+      "ms": 2700
     },
     {
       "sourceId": "gx-dnr",
       "status": "fail",
       "error": "The operation was aborted due to timeout",
-      "ms": 10001
+      "ms": 10000
     },
     {
       "sourceId": "nx-jy",
-      "status": "fail",
-      "error": "fetch failed",
-      "ms": 3419
+      "status": "empty",
+      "ms": 3262
     },
     {
       "sourceId": "mee-tzgg",
       "status": "empty",
-      "ms": 1917
+      "ms": 3827
     },
     {
       "sourceId": "forestry-gsgg",
       "status": "fail",
-      "error": "fetch failed",
-      "ms": 1584
+      "error": "The operation was aborted due to timeout",
+      "ms": 10002
     },
     {
       "sourceId": "yn-lcj-gsgg",
       "status": "fail",
       "error": "HTTP 404",
-      "ms": 2358
+      "ms": 4073
     },
     {
       "sourceId": "yn-dnr",
       "status": "ok",
-      "ms": 2599
+      "ms": 4647
     }
   ],
   "items": [
@@ -139,6 +138,34 @@
         "understory"
       ],
       "date": "2026-02-24",
+      "kind": "新发"
+    },
+    {
+      "id": "live-feaf2bbc",
+      "title": "矿区生态修复方案审查结果公示",
+      "url": "https://dnr.yn.gov.cn/scxx/kysc/jggs/202612/t20261217_4400546.html",
+      "source": "云南省自然资源厅 · 门户",
+      "sourceId": "yn-dnr",
+      "region": "云南",
+      "topics": [
+        "mine",
+        "landscape"
+      ],
+      "date": "2026-12-17",
+      "kind": "新发"
+    },
+    {
+      "id": "live-f4721802",
+      "title": "云南省自然资源厅关于祥云县黄金工业有限责任公司麻栗坡金矿等3个矿区生态修复方案通过审查的公告",
+      "url": "https://dnr.yn.gov.cn/scxx/kysc/jggs/202612/t20261217_4400540.html",
+      "source": "云南省自然资源厅 · 门户",
+      "sourceId": "yn-dnr",
+      "region": "云南",
+      "topics": [
+        "mine",
+        "landscape"
+      ],
+      "date": "2026-12-17",
       "kind": "新发"
     },
     {
