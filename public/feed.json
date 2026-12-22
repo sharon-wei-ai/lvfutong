@@ -1,55 +1,54 @@
 {
-  "fetchedAt": "2026-12-21T03:58:49.735Z",
+  "fetchedAt": "2026-12-22T05:35:48.505Z",
   "itemCount": 8,
   "sources": [
     {
       "sourceId": "mof-repair-fund",
       "status": "ok",
-      "ms": 3765
+      "ms": 1977
     },
     {
       "sourceId": "mof-notice",
       "status": "empty",
-      "ms": 2522
+      "ms": 2435
     },
     {
       "sourceId": "fj-lyj",
       "status": "ok",
-      "ms": 2891
+      "ms": 2687
     },
     {
       "sourceId": "gx-dnr",
       "status": "fail",
       "error": "The operation was aborted due to timeout",
-      "ms": 10001
+      "ms": 10000
     },
     {
       "sourceId": "nx-jy",
       "status": "fail",
       "error": "fetch failed",
-      "ms": 2673
+      "ms": 2268
     },
     {
       "sourceId": "mee-tzgg",
       "status": "empty",
-      "ms": 4453
+      "ms": 3176
     },
     {
       "sourceId": "forestry-gsgg",
-      "status": "fail",
-      "error": "The operation was aborted due to timeout",
-      "ms": 10000
+      "status": "empty",
+      "ms": 8195
     },
     {
       "sourceId": "yn-lcj-gsgg",
       "status": "fail",
       "error": "HTTP 404",
-      "ms": 3549
+      "ms": 3362
     },
     {
       "sourceId": "yn-dnr",
       "status": "ok",
-      "ms": 4359
+      "ms": 3934
     }
   ],
   "items": [
@@ -142,9 +141,9 @@
       "kind": "新发"
     },
     {
-      "id": "live-feaf2bbc",
+      "id": "live-d3294b62",
       "title": "矿区生态修复方案审查结果公示",
-      "url": "https://dnr.yn.gov.cn/scxx/kysc/jggs/202612/t20261217_4400546.html",
+      "url": "https://dnr.yn.gov.cn/zwgk/fdzdgknr/tzgg/202612/t20261222_4401697.html",
       "source": "云南省自然资源厅 · 门户",
       "sourceId": "yn-dnr",
       "region": "云南",
@@ -152,13 +151,13 @@
         "mine",
         "landscape"
       ],
-      "date": "2026-12-17",
+      "date": "2026-12-22",
       "kind": "新发"
     },
     {
-      "id": "live-f4721802",
-      "title": "云南省自然资源厅关于祥云县黄金工业有限责任公司麻栗坡金矿等3个矿区生态修复方案通过审查的公告",
-      "url": "https://dnr.yn.gov.cn/scxx/kysc/jggs/202612/t20261217_4400540.html",
+      "id": "live-d17472c3",
+      "title": "云南省自然资源厅关于玉溪市龙达汽车运输有限公司洛河小铁山铁矿等2个矿区生态修复方案通过审查的公告",
+      "url": "https://dnr.yn.gov.cn/zwgk/fdzdgknr/tzgg/202612/t20261222_4401696.html",
       "source": "云南省自然资源厅 · 门户",
       "sourceId": "yn-dnr",
       "region": "云南",
@@ -166,7 +165,7 @@
         "mine",
         "landscape"
       ],
-      "date": "2026-12-17",
+      "date": "2026-12-22",
       "kind": "新发"
     }
   ]
