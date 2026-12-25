@@ -1,21 +1,21 @@
 {
-  "fetchedAt": "2026-12-24T04:54:26.927Z",
-  "itemCount": 8,
+  "fetchedAt": "2026-12-25T04:41:06.726Z",
+  "itemCount": 6,
   "sources": [
     {
       "sourceId": "mof-repair-fund",
       "status": "ok",
-      "ms": 2777
+      "ms": 1705
     },
     {
       "sourceId": "mof-notice",
       "status": "empty",
-      "ms": 3191
+      "ms": 2367
     },
     {
       "sourceId": "fj-lyj",
       "status": "ok",
-      "ms": 3976
+      "ms": 1774
     },
     {
       "sourceId": "gx-dnr",
@@ -26,28 +26,29 @@
     {
       "sourceId": "nx-jy",
       "status": "empty",
-      "ms": 4354
+      "ms": 3387
     },
     {
       "sourceId": "mee-tzgg",
       "status": "empty",
-      "ms": 4625
+      "ms": 2370
     },
     {
       "sourceId": "forestry-gsgg",
-      "status": "empty",
-      "ms": 5496
+      "status": "fail",
+      "error": "The operation was aborted due to timeout",
+      "ms": 10001
     },
     {
       "sourceId": "yn-lcj-gsgg",
       "status": "fail",
       "error": "HTTP 404",
-      "ms": 5969
+      "ms": 2491
     },
     {
       "sourceId": "yn-dnr",
-      "status": "ok",
-      "ms": 5324
+      "status": "empty",
+      "ms": 3130
     }
   ],
   "items": [
@@ -137,34 +138,6 @@
         "understory"
       ],
       "date": "2026-02-24",
-      "kind": "新发"
-    },
-    {
-      "id": "live-d3294b62",
-      "title": "矿区生态修复方案审查结果公示",
-      "url": "https://dnr.yn.gov.cn/zwgk/fdzdgknr/tzgg/202612/t20261222_4401697.html",
-      "source": "云南省自然资源厅 · 门户",
-      "sourceId": "yn-dnr",
-      "region": "云南",
-      "topics": [
-        "mine",
-        "landscape"
-      ],
-      "date": "2026-12-22",
-      "kind": "新发"
-    },
-    {
-      "id": "live-d17472c3",
-      "title": "云南省自然资源厅关于玉溪市龙达汽车运输有限公司洛河小铁山铁矿等2个矿区生态修复方案通过审查的公告",
-      "url": "https://dnr.yn.gov.cn/zwgk/fdzdgknr/tzgg/202612/t20261222_4401696.html",
-      "source": "云南省自然资源厅 · 门户",
-      "sourceId": "yn-dnr",
-      "region": "云南",
-      "topics": [
-        "mine",
-        "landscape"
-      ],
-      "date": "2026-12-22",
       "kind": "新发"
     }
   ]
