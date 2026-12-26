@@ -1,21 +1,22 @@
 {
-  "fetchedAt": "2026-12-25T04:41:06.726Z",
-  "itemCount": 6,
+  "fetchedAt": "2026-12-26T04:38:17.556Z",
+  "itemCount": 8,
   "sources": [
     {
       "sourceId": "mof-repair-fund",
       "status": "ok",
-      "ms": 1705
+      "ms": 2365
     },
     {
       "sourceId": "mof-notice",
-      "status": "empty",
-      "ms": 2367
+      "status": "fail",
+      "error": "HTTP 502",
+      "ms": 1966
     },
     {
       "sourceId": "fj-lyj",
       "status": "ok",
-      "ms": 1774
+      "ms": 4363
     },
     {
       "sourceId": "gx-dnr",
@@ -26,29 +27,28 @@
     {
       "sourceId": "nx-jy",
       "status": "empty",
-      "ms": 3387
+      "ms": 2108
     },
     {
       "sourceId": "mee-tzgg",
       "status": "empty",
-      "ms": 2370
+      "ms": 2570
     },
     {
       "sourceId": "forestry-gsgg",
-      "status": "fail",
-      "error": "The operation was aborted due to timeout",
-      "ms": 10001
+      "status": "empty",
+      "ms": 7401
     },
     {
       "sourceId": "yn-lcj-gsgg",
       "status": "fail",
       "error": "HTTP 404",
-      "ms": 2491
+      "ms": 3117
     },
     {
       "sourceId": "yn-dnr",
-      "status": "empty",
-      "ms": 3130
+      "status": "ok",
+      "ms": 3374
     }
   ],
   "items": [
@@ -138,6 +138,34 @@
         "understory"
       ],
       "date": "2026-02-24",
+      "kind": "新发"
+    },
+    {
+      "id": "live-974e3b63",
+      "title": "云南省自然资源厅关于文山和兴矿业有限公司富宁县那抖金矿等5个矿区生态修复方案通过审查的公告",
+      "url": "https://dnr.yn.gov.cn/scxx/kysc/jggs/202612/t20261225_4402797.html",
+      "source": "云南省自然资源厅 · 门户",
+      "sourceId": "yn-dnr",
+      "region": "云南",
+      "topics": [
+        "mine",
+        "landscape"
+      ],
+      "date": "2026-12-25",
+      "kind": "新发"
+    },
+    {
+      "id": "live-959962c4",
+      "title": "矿区生态修复方案审查结果公示",
+      "url": "https://dnr.yn.gov.cn/scxx/kysc/jggs/202612/t20261225_4402796.html",
+      "source": "云南省自然资源厅 · 门户",
+      "sourceId": "yn-dnr",
+      "region": "云南",
+      "topics": [
+        "mine",
+        "landscape"
+      ],
+      "date": "2026-12-25",
       "kind": "新发"
     }
   ]
