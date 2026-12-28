@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-27T04:21:55.187Z",
-  "itemCount": 3,
+  "fetchedAt": "2026-12-28T04:50:04.481Z",
+  "itemCount": 7,
   "sources": [
     {
       "sourceId": "mof-repair-fund",
-      "status": "fail",
-      "error": "HTTP 502",
-      "ms": 1797
+      "status": "ok",
+      "ms": 2213
     },
     {
       "sourceId": "mof-notice",
       "status": "empty",
-      "ms": 1775
+      "ms": 2307
     },
     {
       "sourceId": "fj-lyj",
-      "status": "ok",
-      "ms": 2182
+      "status": "fail",
+      "error": "fetch failed",
+      "ms": 2274
     },
     {
       "sourceId": "gx-dnr",
@@ -26,43 +26,106 @@
     },
     {
       "sourceId": "nx-jy",
-      "status": "empty",
-      "ms": 2915
+      "status": "fail",
+      "error": "fetch failed",
+      "ms": 2378
     },
     {
       "sourceId": "mee-tzgg",
       "status": "empty",
-      "ms": 3172
+      "ms": 3247
     },
     {
       "sourceId": "forestry-gsgg",
       "status": "empty",
-      "ms": 5218
+      "ms": 4610
     },
     {
       "sourceId": "yn-lcj-gsgg",
       "status": "fail",
       "error": "HTTP 404",
-      "ms": 3219
+      "ms": 3819
     },
     {
       "sourceId": "yn-dnr",
       "status": "ok",
-      "ms": 3594
+      "ms": 6464
     }
   ],
   "items": [
     {
-      "id": "live-ea7e32f6",
-      "title": "福建省林业局等12单位印发关于加快林下经济高质量发展若干措施的通知 2026-02-11",
-      "url": "https://lyj.fujian.gov.cn/zwgk/zcfg/gfxwjnew/202602/t20260224_7099933.htm",
-      "source": "福建省林业局 · 部门文件",
-      "sourceId": "fj-lyj",
-      "region": "福建",
+      "id": "live-4fe9741e",
+      "title": "财政部关于提前下达2027年重点生态保护修复治理资金预算的通知",
+      "url": "http://zyhj.mof.gov.cn/zxzyzf/zdstbhxf/202611/t20261119_4005012.htm",
+      "source": "财政部 · 重点生态保护修复治理资金",
+      "sourceId": "mof-repair-fund",
+      "region": "全国",
       "topics": [
-        "understory"
+        "fund",
+        "mine",
+        "landscape"
       ],
-      "date": "2026-02-24",
+      "date": "2026-11-19",
+      "kind": "新发"
+    },
+    {
+      "id": "live-62e68b07",
+      "title": "财政部关于下达2026年重点生态保护修复治理资金预算的通知",
+      "url": "http://zyhj.mof.gov.cn/zxzyzf/zdstbhxf/202606/t20260626_3992352.htm",
+      "source": "财政部 · 重点生态保护修复治理资金",
+      "sourceId": "mof-repair-fund",
+      "region": "全国",
+      "topics": [
+        "fund",
+        "mine",
+        "landscape"
+      ],
+      "date": "2026-06-26",
+      "kind": "新发"
+    },
+    {
+      "id": "live-417e525f",
+      "title": "财政部关于提前下达2026年重点生态保护修复治理资金预算的通知",
+      "url": "http://zyhj.mof.gov.cn/zxzyzf/zdstbhxf/202511/t20251118_3976614.htm",
+      "source": "财政部 · 重点生态保护修复治理资金",
+      "sourceId": "mof-repair-fund",
+      "region": "全国",
+      "topics": [
+        "fund",
+        "mine",
+        "landscape"
+      ],
+      "date": "2025-11-18",
+      "kind": "新发"
+    },
+    {
+      "id": "live-59724cdf",
+      "title": "财政部关于下达2025年重点生态保护修复治理资金预算的通知",
+      "url": "http://zyhj.mof.gov.cn/zxzyzf/zdstbhxf/202507/t20250702_3967013.htm",
+      "source": "财政部 · 重点生态保护修复治理资金",
+      "sourceId": "mof-repair-fund",
+      "region": "全国",
+      "topics": [
+        "fund",
+        "mine",
+        "landscape"
+      ],
+      "date": "2025-07-02",
+      "kind": "新发"
+    },
+    {
+      "id": "live-f4fae20c",
+      "title": "财政部关于提前下达2025年重点生态保护修复治理资金预算的通知",
+      "url": "http://zyhj.mof.gov.cn/zxzyzf/zdstbhxf/202411/t20241122_3948202.htm",
+      "source": "财政部 · 重点生态保护修复治理资金",
+      "sourceId": "mof-repair-fund",
+      "region": "全国",
+      "topics": [
+        "fund",
+        "mine",
+        "landscape"
+      ],
+      "date": "2024-11-22",
       "kind": "新发"
     },
     {
