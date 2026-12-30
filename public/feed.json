@@ -1,21 +1,21 @@
 {
-  "fetchedAt": "2026-12-29T05:56:36.507Z",
-  "itemCount": 8,
+  "fetchedAt": "2026-12-30T04:58:00.507Z",
+  "itemCount": 9,
   "sources": [
     {
       "sourceId": "mof-repair-fund",
       "status": "ok",
-      "ms": 1608
+      "ms": 1392
     },
     {
       "sourceId": "mof-notice",
       "status": "empty",
-      "ms": 1506
+      "ms": 3180
     },
     {
       "sourceId": "fj-lyj",
       "status": "ok",
-      "ms": 2487
+      "ms": 3292
     },
     {
       "sourceId": "gx-dnr",
@@ -27,29 +27,29 @@
       "sourceId": "nx-jy",
       "status": "fail",
       "error": "fetch failed",
-      "ms": 1827
+      "ms": 2724
     },
     {
       "sourceId": "mee-tzgg",
       "status": "empty",
-      "ms": 2888
+      "ms": 4666
     },
     {
       "sourceId": "forestry-gsgg",
       "status": "fail",
-      "error": "fetch failed",
-      "ms": 3125
+      "error": "The operation was aborted due to timeout",
+      "ms": 10001
     },
     {
       "sourceId": "yn-lcj-gsgg",
       "status": "fail",
       "error": "HTTP 404",
-      "ms": 3171
+      "ms": 4115
     },
     {
       "sourceId": "yn-dnr",
       "status": "ok",
-      "ms": 3550
+      "ms": 5347
     }
   ],
   "items": [
@@ -139,6 +139,20 @@
         "understory"
       ],
       "date": "2026-02-24",
+      "kind": "新发"
+    },
+    {
+      "id": "live-7460029b",
+      "title": "云南省自然资源厅关于将昆钢集团玉溪大红山矿业有限公司二道河铁矿等矿山纳入云南省省级绿色矿山名录的公告",
+      "url": "https://dnr.yn.gov.cn/zwgk/fdzdgknr/tzgg/202612/t20261229_4403402.html",
+      "source": "云南省自然资源厅 · 门户",
+      "sourceId": "yn-dnr",
+      "region": "云南",
+      "topics": [
+        "mine",
+        "landscape"
+      ],
+      "date": "2026-12-29",
       "kind": "新发"
     },
     {
